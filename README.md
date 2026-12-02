@@ -117,7 +117,7 @@ jobs:
 | `install-directory` | `.` | Where `npm ci` installs the release tool |
 | `cli` | `npx commit-and-tag-version` | How to run it from the repo root |
 | `version-file` | `package.json` | Where the released version is read |
-| `pre-release-check` | `node scripts/check-version-sync.cjs` | Run before cutting; empty to skip |
+| `pre-release-check` | `npx --no-install eifi1-version-sync` | Run before cutting; empty to skip. The default is `@eifi1/ui-kit`'s bin (since v1.3.2; it reads `.versionrc`'s `bumpFiles`); an app on its own `check-version-sync.cjs` passes `node scripts/check-version-sync.cjs` |
 | `node-version-file` | `.nvmrc` | |
 
 ## Composite actions (steps inside an app's own job)
