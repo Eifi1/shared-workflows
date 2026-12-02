@@ -42,7 +42,7 @@ on:
       pre-release-check:
         description: Command run before cutting (e.g. a version-sync check). Empty to skip.
         type: string
-        default: node scripts/check-version-sync.cjs
+        default: npx --no-install eifi1-version-sync
       node-version-file:
         type: string
         default: .nvmrc
